@@ -5,14 +5,14 @@
 # Translators:
 # okpail <okpail@gmail.com>, 2014
 # Varkentjes, 2020
-# Stephan Paternotte <stephan@paternottes.net>, 2025
+# Stephan Paternotte <stephan@paternottes.net>, 2025-2026
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-13 15:29+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
-"Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2025\n"
+"Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2025-2026\n"
 "Language-Team: Dutch (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/nl/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,19 +27,19 @@ msgid "Backup"
 msgstr "Back-up"
 
 msgid "Backup details"
-msgstr ""
+msgstr "Back-up details"
 
 msgid "Backup set"
-msgstr ""
+msgstr "Back-upset"
 
 msgid "Backup settings (shared folder, method, retention)."
-msgstr ""
+msgstr "Back-up instellingen (gedeelde map, methode, behoud)."
 
 msgid "Cancel"
-msgstr ""
+msgstr "Annuleren"
 
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 msgid "Date & Time"
 msgstr "Datum & Tijd"
@@ -51,10 +51,10 @@ msgid ""
 "demand. For borg the repository is pruned and compacted; for "
 "dd/ddfull/fsarchiver the oldest dated backup files are deleted. The rsync "
 "method keeps a single mirror, so there is nothing to purge."
-msgstr ""
+msgstr "Verwijder nu oude back-ups, waarbij alleen de meest recente worden bewaard. Oude back-ups worden normaal gesproken automatisch verwijderd wanneer een back-up is voltooid, maar als het bestemmingsbestandssysteem vol raakt, wordt die stap nooit uitgevoerd - gebruik dit om op verzoek ruimte terug te winnen. Voor borg wordt de repository gesnoeid en gecompacteerd; voor dd/ddfull/fsarchiver worden de oudste gedateerde back-upbestanden verwijderd. De rsync-methode houdt één spiegel, dus er valt niets te verwijderen."
 
 msgid "Delete old backups, keeping only the most recent ones."
-msgstr ""
+msgstr "Verwijder oude back-ups en bewaar alleen de meest recente."
 
 msgid "Edit scheduled backup."
 msgstr "Geplande back-up bewerken."
@@ -63,7 +63,7 @@ msgid "Extra options"
 msgstr "Extra opties"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Bestandssysteem"
 
 msgid "Fix cron"
 msgstr "Cron repareren"
@@ -79,25 +79,25 @@ msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
 "deletes backups older than X days; 'By count' keeps only the X most recent "
 "backup sets."
-msgstr ""
+msgstr "De wijze waarop de waarde Behouden wordt geïnterpreteerd wanneer oude back-ups worden verwijderd. 'Op leeftijd' verwijdert back-ups die ouder zijn dan X dagen; 'Op aantal' behoudt alleen de X meest recente back-upsets."
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
 "count' mode this keeps the X most recent backup sets (borg uses --keep-last)"
 " and deletes everything older."
-msgstr ""
+msgstr "In de modus 'Op leeftijd' wordt X dagen aan back-ups bewaard (gebruikt find -mtime). In de modus 'Op aantal' worden de X meest recente back-upsets bewaard (borg gebruikt --keep-last) en alles wat ouder is verwijderd."
 
 msgid "Info"
-msgstr ""
+msgstr "Info"
 
 msgid "Keep"
 msgstr "Bewaren"
 
 msgid "Keep by age (days)"
-msgstr ""
+msgstr "Bewaren op leeftijd (dagen)"
 
 msgid "Keep by count (number of backups)"
-msgstr ""
+msgstr "Bewaren op aantal (aantal back-ups)"
 
 msgid "Message"
 msgstr "Bericht"
@@ -108,57 +108,57 @@ msgstr "Methode"
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
 "is deleted."
-msgstr ""
+msgstr "Aantal meest recente back-upsets (borgarchieven) om te bewaren. Alles wat ouder is, wordt verwijderd."
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
 " erased."
-msgstr ""
+msgstr "Alleen verwijderbare/USB-schijven worden vermeld. ALLE GEGEVENS op het geselecteerde apparaat worden gewist."
 
 msgid "Password"
 msgstr "Wachtwoord"
 
 msgid "Prepare recovery USB"
-msgstr ""
+msgstr "Herstel-USB voorbereiden"
 
 msgid "Preparing recovery USB ..."
-msgstr ""
+msgstr "Herstel-USB voorbereiden…"
 
 msgid "Purge"
-msgstr ""
+msgstr "Verwijderen"
 
 msgid "Purge old backups"
-msgstr ""
+msgstr "Oude back-ups verwijderen"
 
 msgid "Purging old backups ..."
-msgstr ""
+msgstr "Oude back-ups verwijderen…"
 
 msgid "Recovery USB"
-msgstr ""
+msgstr "Herstel-USB"
 
 msgid "Recreate the scheduled backup cron task if it was deleted."
-msgstr ""
+msgstr "Maak de geplande back-up cron-taak opnieuw aan als deze is verwijderd."
 
 msgid "Retention"
-msgstr ""
+msgstr "Behoud"
 
 msgid "Root device"
 msgstr "Root-apparaat"
 
 msgid "Run a backup now."
-msgstr ""
+msgstr "Nu een back-up uitvoeren."
 
 msgid "Schedule"
 msgstr "Planning"
 
 msgid "Schedule automatic backups."
-msgstr ""
+msgstr "Automatische back-ups plannen."
 
 msgid "Scheduled Backup"
 msgstr "Geplande back-up"
 
 msgid "Select a removable device ..."
-msgstr ""
+msgstr "Selecteer een verwijderbaar apparaat…"
 
 msgid "Settings"
 msgstr "Instellingen"
@@ -167,19 +167,19 @@ msgid "Shared folder"
 msgstr "Gedeelde map"
 
 msgid "Show details for the selected backup (borg info / files)."
-msgstr ""
+msgstr "Details tonen voor de geselecteerde back-up (borginfo/bestanden)."
 
 msgid "Show more output when checked."
 msgstr "Meer uitvoer weergeven indien aangevinkt."
 
 msgid "Size"
-msgstr ""
+msgstr "Grootte"
 
 msgid "Starting backup ..."
 msgstr "Back-up starten…"
 
 msgid "Target device"
-msgstr ""
+msgstr "Doelapparaat"
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "Het veld mag alleen * bevatten of een door komma's gescheiden lijst met waarden."
@@ -190,12 +190,12 @@ msgstr "De locatie van de back-upbestanden."
 msgid ""
 "This will ERASE the selected device and write the recovery bundle to it. "
 "Continue?"
-msgstr ""
+msgstr "Hierdoor wordt het geselecteerde apparaat GEWIST en wordt de herstelbundel ernaar geschreven. Doorgaan?"
 
 msgid ""
 "This will permanently delete all but the {{ keep }} most recent backups. "
 "Continue?"
-msgstr ""
+msgstr "Hierdoor worden alle, behalve de {{ keep }} meest recente back-ups, permanent verwijderd. Doorgaan?"
 
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
@@ -210,7 +210,7 @@ msgid "Verbose output"
 msgstr "Uitgebreide uitvoer"
 
 msgid "Volume label"
-msgstr ""
+msgstr "Volume-label"
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -218,10 +218,10 @@ msgid ""
 "within OpenMediaVault because it overwrites the disk the system boots from. "
 "Boot a live/rescue environment, open this device and run 'sudo ./omv-"
 "restore-helper auto'."
-msgstr ""
+msgstr "Schrijf een herstelbundel (de geselecteerde back-up, de herstelhelper, het manifest en een README) naar een verwijderbaar USB-apparaat. Een herstel kan niet vanuit OpenMediaVault worden uitgevoerd omdat het de schijf overschrijft waar het systeem vanaf opstart. Start een live/rescue omgeving op, open dit apparaat en voer 'sudo./omv-restore-helper auto' uit."
 
 msgid "Write the selected backup to a removable recovery USB device."
-msgstr ""
+msgstr "Schrijf de geselecteerde back-up naar een verwijderbaar herstel-USB-apparaat."
 
 msgid "borgbackup"
 msgstr "borgbackup"
@@ -241,15 +241,15 @@ msgid "dd full disk"
 msgstr "dd full disk"
 
 msgid "exFAT (cross-platform)"
-msgstr ""
+msgstr "exFAT (cross-platform)"
 
 msgid ""
 "exFAT is also readable on Windows/macOS - useful for writing an SBC image "
 "from another computer."
-msgstr ""
+msgstr "exFAT is ook leesbaar op Windows/macOS - handig voor het schrijven van een SBC-image vanaf een andere computer."
 
 msgid "ext4 (Linux)"
-msgstr ""
+msgstr "ext4 (Linux)"
 
 msgid "fsarchiver"
 msgstr "fsarchiver"

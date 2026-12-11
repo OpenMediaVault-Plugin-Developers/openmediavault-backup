@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the openmediavault-backup package.
 # 
 # Translators:
-# Andi Chandler <andi@gowling.com>, 2015,2017,2019-2023
+# Andi Chandler <andi@gowling.com>, 2015,2017,2019-2023,2026
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-13 15:29+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
-"Last-Translator: Andi Chandler <andi@gowling.com>, 2015,2017,2019-2023\n"
+"Last-Translator: Andi Chandler <andi@gowling.com>, 2015,2017,2019-2023,2026\n"
 "Language-Team: English (United Kingdom) (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/en_GB/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,19 +25,19 @@ msgid "Backup"
 msgstr "Backup"
 
 msgid "Backup details"
-msgstr ""
+msgstr "Backup details"
 
 msgid "Backup set"
-msgstr ""
+msgstr "Backup set"
 
 msgid "Backup settings (shared folder, method, retention)."
-msgstr ""
+msgstr "Backup settings (shared folder, method, retention)."
 
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel"
 
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 msgid "Date & Time"
 msgstr "Date & Time"
@@ -49,10 +49,10 @@ msgid ""
 "demand. For borg the repository is pruned and compacted; for "
 "dd/ddfull/fsarchiver the oldest dated backup files are deleted. The rsync "
 "method keeps a single mirror, so there is nothing to purge."
-msgstr ""
+msgstr "Delete old backups now, keeping only the most recent ones. Old backups are normally purged automatically when a backup finishes, but if the destination filesystem fills up that step never runs - use this to reclaim space on demand. For borg the repository is pruned and compacted; for dd/ddfull/fsarchiver the oldest dated backup files are deleted. The rsync method keeps a single mirror, so there is nothing to purge."
 
 msgid "Delete old backups, keeping only the most recent ones."
-msgstr ""
+msgstr "Delete old backups, keeping only the most recent ones."
 
 msgid "Edit scheduled backup."
 msgstr "Edit scheduled backup."
@@ -61,7 +61,7 @@ msgid "Extra options"
 msgstr "Extra options"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Filesystem"
 
 msgid "Fix cron"
 msgstr "Fix cron"
@@ -77,25 +77,25 @@ msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
 "deletes backups older than X days; 'By count' keeps only the X most recent "
 "backup sets."
-msgstr ""
+msgstr "How the Keep value is interpreted when old backups are purged. 'By age' deletes backups older than X days; 'By count' keeps only the X most recent backup sets."
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
 "count' mode this keeps the X most recent backup sets (borg uses --keep-last)"
 " and deletes everything older."
-msgstr ""
+msgstr "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by count' mode this keeps the X most recent backup sets (borg uses --keep-last) and deletes everything older."
 
 msgid "Info"
-msgstr ""
+msgstr "Info"
 
 msgid "Keep"
 msgstr "Keep"
 
 msgid "Keep by age (days)"
-msgstr ""
+msgstr "Keep by age (days)"
 
 msgid "Keep by count (number of backups)"
-msgstr ""
+msgstr "Keep by count (number of backups)"
 
 msgid "Message"
 msgstr "Message"
@@ -106,57 +106,57 @@ msgstr "Method"
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
 "is deleted."
-msgstr ""
+msgstr "Number of most recent backup sets (borg archives) to keep. Everything older is deleted."
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
 " erased."
-msgstr ""
+msgstr "Only removable/USB disks are listed. ALL DATA on the selected device will be erased."
 
 msgid "Password"
 msgstr "Password"
 
 msgid "Prepare recovery USB"
-msgstr ""
+msgstr "Prepare recovery USB"
 
 msgid "Preparing recovery USB ..."
-msgstr ""
+msgstr "Preparing recovery USB ..."
 
 msgid "Purge"
-msgstr ""
+msgstr "Purge"
 
 msgid "Purge old backups"
-msgstr ""
+msgstr "Purge old backups"
 
 msgid "Purging old backups ..."
-msgstr ""
+msgstr "Purging old backups ..."
 
 msgid "Recovery USB"
-msgstr ""
+msgstr "Recovery USB"
 
 msgid "Recreate the scheduled backup cron task if it was deleted."
-msgstr ""
+msgstr "Recreate the scheduled backup cron task if it was deleted."
 
 msgid "Retention"
-msgstr ""
+msgstr "Retention"
 
 msgid "Root device"
 msgstr "Root device"
 
 msgid "Run a backup now."
-msgstr ""
+msgstr "Run a backup now."
 
 msgid "Schedule"
 msgstr "Schedule"
 
 msgid "Schedule automatic backups."
-msgstr ""
+msgstr "Schedule automatic backups."
 
 msgid "Scheduled Backup"
 msgstr "Scheduled Backup"
 
 msgid "Select a removable device ..."
-msgstr ""
+msgstr "Select a removable device ..."
 
 msgid "Settings"
 msgstr "Settings"
@@ -165,19 +165,19 @@ msgid "Shared folder"
 msgstr "Shared folder"
 
 msgid "Show details for the selected backup (borg info / files)."
-msgstr ""
+msgstr "Show details for the selected backup (borg info / files)."
 
 msgid "Show more output when checked."
 msgstr "Show more output when checked."
 
 msgid "Size"
-msgstr ""
+msgstr "Size"
 
 msgid "Starting backup ..."
 msgstr "Starting backup ..."
 
 msgid "Target device"
-msgstr ""
+msgstr "Target device"
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "The field should only contain * or a comma separated list of values."
@@ -188,12 +188,12 @@ msgstr "The location of the backup files."
 msgid ""
 "This will ERASE the selected device and write the recovery bundle to it. "
 "Continue?"
-msgstr ""
+msgstr "This will ERASE the selected device and write the recovery bundle to it. Continue?"
 
 msgid ""
 "This will permanently delete all but the {{ keep }} most recent backups. "
 "Continue?"
-msgstr ""
+msgstr "This will permanently delete all but the {{ keep }} most recent backups. Continue?"
 
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
@@ -208,7 +208,7 @@ msgid "Verbose output"
 msgstr "Verbose output"
 
 msgid "Volume label"
-msgstr ""
+msgstr "Volume label"
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -216,10 +216,10 @@ msgid ""
 "within OpenMediaVault because it overwrites the disk the system boots from. "
 "Boot a live/rescue environment, open this device and run 'sudo ./omv-"
 "restore-helper auto'."
-msgstr ""
+msgstr "Write a recovery bundle (the selected backup, the restore helper, its manifest and a README) to a removable USB device. A restore cannot run from within OpenMediaVault because it overwrites the disk the system boots from. Boot a live/rescue environment, open this device and run 'sudo ./omv-restore-helper auto'."
 
 msgid "Write the selected backup to a removable recovery USB device."
-msgstr ""
+msgstr "Write the selected backup to a removable recovery USB device."
 
 msgid "borgbackup"
 msgstr "borgbackup"
@@ -239,15 +239,15 @@ msgid "dd full disk"
 msgstr "dd full disk"
 
 msgid "exFAT (cross-platform)"
-msgstr ""
+msgstr "exFAT (cross-platform)"
 
 msgid ""
 "exFAT is also readable on Windows/macOS - useful for writing an SBC image "
 "from another computer."
-msgstr ""
+msgstr "exFAT is also readable on Windows/macOS - useful for writing an SBC image from another computer."
 
 msgid "ext4 (Linux)"
-msgstr ""
+msgstr "ext4 (Linux)"
 
 msgid "fsarchiver"
 msgstr "fsarchiver"

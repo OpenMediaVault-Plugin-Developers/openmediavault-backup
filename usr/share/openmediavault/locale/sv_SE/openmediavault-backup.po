@@ -3,7 +3,8 @@
 # This file is distributed under the same license as the openmediavault-backup package.
 # 
 # Translators:
-# Karl Jonatan Nyberg, 2022-2023
+# efef6ec5b435a041fce803c7f8af77d2_2341d43, 2017-2018,2020
+# Jonatan Nyberg, 2022-2023
 # efef6ec5b435a041fce803c7f8af77d2_2341d43, 2018,2020
 # efef6ec5b435a041fce803c7f8af77d2_2341d43, 2017
 msgid ""
@@ -12,7 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-13 15:29+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
-"Last-Translator: Karl Jonatan Nyberg, 2022-2023\n"
+"Last-Translator: efef6ec5b435a041fce803c7f8af77d2_2341d43, 2017-2018,2020\n"
 "Language-Team: Swedish (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,22 +28,22 @@ msgid "Backup"
 msgstr "Säkerhetskopiering"
 
 msgid "Backup details"
-msgstr ""
+msgstr "Information om säkerhetskopian"
 
 msgid "Backup set"
-msgstr ""
+msgstr "Säkerhetskopieringsuppsättning"
 
 msgid "Backup settings (shared folder, method, retention)."
-msgstr ""
+msgstr "Inställningar för säkerhetskopiering (delad mapp, metod och lagringstid)."
 
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 msgid "Date & Time"
-msgstr "Datum & tid"
+msgstr "Datum och tid"
 
 msgid ""
 "Delete old backups now, keeping only the most recent ones. Old backups are "
@@ -51,53 +52,53 @@ msgid ""
 "demand. For borg the repository is pruned and compacted; for "
 "dd/ddfull/fsarchiver the oldest dated backup files are deleted. The rsync "
 "method keeps a single mirror, so there is nothing to purge."
-msgstr ""
+msgstr "Ta bort gamla säkerhetskopior nu och behåll endast de senaste. Gamla säkerhetskopior gallras normalt automatiskt när en säkerhetskopiering är klar, men om målfilsystemet blir fullt körs aldrig det steget. Använd detta för att frigöra utrymme vid behov. För Borg gallras och kompakteras förrådet. För dd, ddfull och fsarchiver tas de äldsta daterade säkerhetskopieringsfilerna bort. rsync-metoden behåller en enda spegling, så där finns inget att gallra."
 
 msgid "Delete old backups, keeping only the most recent ones."
-msgstr ""
+msgstr "Ta bort gamla säkerhetskopior och behåll endast de senaste."
 
 msgid "Edit scheduled backup."
 msgstr "Redigera schemalagd säkerhetskopiering."
 
 msgid "Extra options"
-msgstr "Extra alternativ"
+msgstr "Extra inställningar"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Filsystem"
 
 msgid "Fix cron"
-msgstr "Åtgärda cron"
+msgstr "Återskapa cron-jobb"
 
 msgid "Fixing cron task if deleted ..."
-msgstr "Åtgärdar cron-uppgift om den tas bort ..."
+msgstr "Återskapar cron-jobbet om det har tagits bort…"
 
 msgid ""
 "For advanced users only - Do not use unless exact root device is known."
-msgstr "Endast för avancerade användare - Använd inte om inte exakt root-enhet är känd."
+msgstr "Endast för avancerade användare – använd inte alternativet om den exakta rotenheten inte är känd."
 
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
 "deletes backups older than X days; 'By count' keeps only the X most recent "
 "backup sets."
-msgstr ""
+msgstr "Anger hur värdet Behåll tolkas när gamla säkerhetskopior gallras. ”Efter ålder” tar bort kopior som är äldre än X dagar. ”Efter antal” behåller endast de X senaste säkerhetskopieringsuppsättningarna."
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
 "count' mode this keeps the X most recent backup sets (borg uses --keep-last)"
 " and deletes everything older."
-msgstr ""
+msgstr "I läget ”efter ålder” behålls säkerhetskopior från X dagar, med find -mtime. I läget ”efter antal” behålls de X senaste säkerhetskopieringsuppsättningarna, Borg använder --keep-last, och allt äldre tas bort."
 
 msgid "Info"
-msgstr ""
+msgstr "Information"
 
 msgid "Keep"
 msgstr "Behåll"
 
 msgid "Keep by age (days)"
-msgstr ""
+msgstr "Behåll efter ålder (dagar)"
 
 msgid "Keep by count (number of backups)"
-msgstr ""
+msgstr "Behåll efter antal (antal säkerhetskopior)"
 
 msgid "Message"
 msgstr "Meddelande"
@@ -108,57 +109,57 @@ msgstr "Metod"
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
 "is deleted."
-msgstr ""
+msgstr "Antal av de senaste säkerhetskopieringsuppsättningarna, det vill säga Borg-arkiven, som ska behållas. Allt äldre tas bort."
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
 " erased."
-msgstr ""
+msgstr "Endast flyttbara enheter och USB-enheter visas. ALLA DATA på den valda enheten raderas."
 
 msgid "Password"
 msgstr "Lösenord"
 
 msgid "Prepare recovery USB"
-msgstr ""
+msgstr "Förbered återställnings-USB"
 
 msgid "Preparing recovery USB ..."
-msgstr ""
+msgstr "Förbereder återställnings-USB…"
 
 msgid "Purge"
-msgstr ""
+msgstr "Gallra"
 
 msgid "Purge old backups"
-msgstr ""
+msgstr "Gallra gamla säkerhetskopior"
 
 msgid "Purging old backups ..."
-msgstr ""
+msgstr "Gallrar gamla säkerhetskopior…"
 
 msgid "Recovery USB"
-msgstr ""
+msgstr "Återställnings-USB"
 
 msgid "Recreate the scheduled backup cron task if it was deleted."
-msgstr ""
+msgstr "Återskapa cron-jobbet för schemalagd säkerhetskopiering om det har tagits bort."
 
 msgid "Retention"
-msgstr ""
+msgstr "Lagringstid"
 
 msgid "Root device"
-msgstr "Root-enhet"
+msgstr "Rotenhet"
 
 msgid "Run a backup now."
-msgstr ""
+msgstr "Kör en säkerhetskopiering nu."
 
 msgid "Schedule"
-msgstr "Schemalägg"
+msgstr "Schema"
 
 msgid "Schedule automatic backups."
-msgstr ""
+msgstr "Schemalägg automatiska säkerhetskopieringar."
 
 msgid "Scheduled Backup"
 msgstr "Schemalagd säkerhetskopiering"
 
 msgid "Select a removable device ..."
-msgstr ""
+msgstr "Välj en flyttbar enhet…"
 
 msgid "Settings"
 msgstr "Inställningar"
@@ -167,19 +168,19 @@ msgid "Shared folder"
 msgstr "Delad mapp"
 
 msgid "Show details for the selected backup (borg info / files)."
-msgstr ""
+msgstr "Visa information om den valda säkerhetskopian (borg info/filer)."
 
 msgid "Show more output when checked."
-msgstr ""
+msgstr "Visa mer utdata när alternativet är markerat."
 
 msgid "Size"
-msgstr ""
+msgstr "Storlek"
 
 msgid "Starting backup ..."
-msgstr "Startar säkerhetskopiering ..."
+msgstr "Startar säkerhetskopiering…"
 
 msgid "Target device"
-msgstr ""
+msgstr "Målenhet"
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "Fältet ska bara innehålla * eller en kommaseparerad lista med värden."
@@ -190,27 +191,27 @@ msgstr "Platsen för säkerhetskopieringsfilerna."
 msgid ""
 "This will ERASE the selected device and write the recovery bundle to it. "
 "Continue?"
-msgstr ""
+msgstr "Detta RADERAR den valda enheten och skriver återställningspaketet till den. Vill du fortsätta?"
 
 msgid ""
 "This will permanently delete all but the {{ keep }} most recent backups. "
 "Continue?"
-msgstr ""
+msgstr "Detta tar permanent bort alla utom de {{ keep }} senaste säkerhetskopiorna. Vill du fortsätta?"
 
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
 "separate additional entries with a space. Example<br />--exclude=/pool "
 "--exclude=/test<br />Warning!!  You can break the backup with wrong options."
-msgstr "För att utesluta tilläggskataloger, lägg till --exclude= före varje katalog och separera ytterligare poster med ett mellanslag. Exempel<br />--exclude=/pool --exclude=/test<br />Varning!! Du kan bryta säkerhetskopian med fel alternativ."
+msgstr "Uteslut ytterligare mappar genom att lägga till --exclude= före varje mapp och avgränsa posterna med blanksteg. Exempel:<br />--exclude=/pool --exclude=/test<br />Varning! Felaktiga alternativ kan göra säkerhetskopian obrukbar."
 
 msgid "Updated backup settings."
-msgstr "Uppdaterade säkerhetskopieringsinställningarna."
+msgstr "Inställningarna för säkerhetskopiering har uppdaterats."
 
 msgid "Verbose output"
-msgstr ""
+msgstr "Utförlig utdata"
 
 msgid "Volume label"
-msgstr ""
+msgstr "Volymetikett"
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -218,10 +219,10 @@ msgid ""
 "within OpenMediaVault because it overwrites the disk the system boots from. "
 "Boot a live/rescue environment, open this device and run 'sudo ./omv-"
 "restore-helper auto'."
-msgstr ""
+msgstr "Skriv ett återställningspaket, bestående av den valda säkerhetskopian, återställningshjälpen, dess manifest och en README-fil, till en flyttbar USB-enhet. En återställning kan inte köras inifrån OpenMediaVault eftersom disken som systemet startar från skrivs över. Starta en live- eller räddningsmiljö, öppna enheten och kör ”sudo ./omv-restore-helper auto”."
 
 msgid "Write the selected backup to a removable recovery USB device."
-msgstr ""
+msgstr "Skriv den valda säkerhetskopian till en flyttbar USB-enhet för återställning."
 
 msgid "borgbackup"
 msgstr "borgbackup"
@@ -235,21 +236,21 @@ msgid ""
 "/>fsarchiver - use fsarchiver to clone the OS partition to an archive "
 "file<br />borgbackup - use borgbackup to backup system to an archive file<br"
 " />rsync - use rsync to sync files to destination directory"
-msgstr ""
+msgstr "dd – använd dd för att klona operativsystemets partition till en komprimerad avbildningsfil.<br />dd full disk – använd dd för att klona hela enheten till en komprimerad avbildningsfil.<br />fsarchiver – använd fsarchiver för att klona operativsystemets partition till en arkivfil<br />borgbackup – använd borgbackup för att säkerhetskopiera systemet till en arkivfil<br />rsync – använd rsync för att synkronisera filer till målmappen"
 
 msgid "dd full disk"
 msgstr "dd full disk"
 
 msgid "exFAT (cross-platform)"
-msgstr ""
+msgstr "exFAT (plattformsoberoende)"
 
 msgid ""
 "exFAT is also readable on Windows/macOS - useful for writing an SBC image "
 "from another computer."
-msgstr ""
+msgstr "exFAT kan även läsas i Windows och macOS, vilket är användbart när en SBC-avbild ska skrivas från en annan dator."
 
 msgid "ext4 (Linux)"
-msgstr ""
+msgstr "ext4 (Linux)"
 
 msgid "fsarchiver"
 msgstr "fsarchiver"

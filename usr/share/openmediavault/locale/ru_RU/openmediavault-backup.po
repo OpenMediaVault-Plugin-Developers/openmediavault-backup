@@ -21,28 +21,28 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
 
 msgid "Action"
-msgstr ""
+msgstr "Действие"
 
 msgid "Backup"
 msgstr "Резервное копирование"
 
 msgid "Backup details"
-msgstr ""
+msgstr "Детали резервной копии"
 
 msgid "Backup set"
-msgstr ""
+msgstr "Набор резервных копий"
 
 msgid "Backup settings (shared folder, method, retention)."
-msgstr ""
+msgstr "Настройки резервного копирования (общая папка, метод, хранение)."
 
 msgid "Cancel"
-msgstr ""
+msgstr "Отмена"
 
 msgid "Date"
-msgstr ""
+msgstr "Дата"
 
 msgid "Date & Time"
-msgstr ""
+msgstr "Дата и время"
 
 msgid ""
 "Delete old backups now, keeping only the most recent ones. Old backups are "
@@ -51,56 +51,56 @@ msgid ""
 "demand. For borg the repository is pruned and compacted; for "
 "dd/ddfull/fsarchiver the oldest dated backup files are deleted. The rsync "
 "method keeps a single mirror, so there is nothing to purge."
-msgstr ""
+msgstr "Удалить старые резервные копии, оставив только самые свежие. Обычно они удаляются автоматически по завершении резервного копирования, но если файловая система назначения заполнилась, этот шаг не выполняется — используйте, чтобы освободить место по требованию. Для borg выполняется очистка (prune) и уплотнение репозитория; для dd/ddfull/fsarchiver удаляются самые старые файлы резервных копий. Метод rsync хранит одну зеркальную копию — удалять нечего."
 
 msgid "Delete old backups, keeping only the most recent ones."
-msgstr ""
+msgstr "Удалить старые резервные копии, оставив только самые свежие."
 
 msgid "Edit scheduled backup."
-msgstr ""
+msgstr "Изменение запланированного резервного копирования."
 
 msgid "Extra options"
-msgstr ""
+msgstr "Дополнительные параметры"
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Файловая система"
 
 msgid "Fix cron"
-msgstr ""
+msgstr "Исправить cron"
 
 msgid "Fixing cron task if deleted ..."
-msgstr ""
+msgstr "Восстановление задачи cron, если она удалена ..."
 
 msgid ""
 "For advanced users only - Do not use unless exact root device is known."
-msgstr "Только для опытных пользователей. Не используйте, если не известно точное корневое устройство."
+msgstr "Только для опытных пользователей — не используйте, если точно неизвестно корневое устройство."
 
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
 "deletes backups older than X days; 'By count' keeps only the X most recent "
 "backup sets."
-msgstr ""
+msgstr "Как интерпретируется значение «Хранить» при очистке старых копий. «По возрасту» удаляет копии старше X дней; «По количеству» оставляет только X самых свежих наборов."
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
 "count' mode this keeps the X most recent backup sets (borg uses --keep-last)"
 " and deletes everything older."
-msgstr ""
+msgstr "В режиме «по возрасту» хранятся копии за X дней (используется find -mtime). В режиме «по количеству» остаются X самых свежих наборов (borg использует --keep-last), всё более старое удаляется."
 
 msgid "Info"
-msgstr ""
+msgstr "Информация"
 
 msgid "Keep"
-msgstr "Хранение"
+msgstr "Хранить"
 
 msgid "Keep by age (days)"
-msgstr ""
+msgstr "Хранить по возрасту (дней)"
 
 msgid "Keep by count (number of backups)"
-msgstr ""
+msgstr "Хранить по количеству (число копий)"
 
 msgid "Message"
-msgstr ""
+msgstr "Сообщение"
 
 msgid "Method"
 msgstr "Метод"
@@ -108,109 +108,109 @@ msgstr "Метод"
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
 "is deleted."
-msgstr ""
+msgstr "Сколько самых свежих наборов (архивов borg) хранить. Всё более старое удаляется."
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
 " erased."
-msgstr ""
+msgstr "Показаны только съёмные/USB-диски. ВСЕ ДАННЫЕ на выбранном устройстве будут стёрты."
 
 msgid "Password"
 msgstr "Пароль"
 
 msgid "Prepare recovery USB"
-msgstr ""
+msgstr "Подготовить USB для восстановления"
 
 msgid "Preparing recovery USB ..."
-msgstr ""
+msgstr "Подготовка USB восстановления ..."
 
 msgid "Purge"
-msgstr ""
+msgstr "Очистить"
 
 msgid "Purge old backups"
-msgstr ""
+msgstr "Удалить старые копии"
 
 msgid "Purging old backups ..."
-msgstr ""
+msgstr "Удаление старых копий ..."
 
 msgid "Recovery USB"
-msgstr ""
+msgstr "USB для восстановления"
 
 msgid "Recreate the scheduled backup cron task if it was deleted."
-msgstr ""
+msgstr "Пересоздаёт задачу cron запланированного резервного копирования, если она была удалена."
 
 msgid "Retention"
-msgstr ""
+msgstr "Хранение"
 
 msgid "Root device"
 msgstr "Корневое устройство"
 
 msgid "Run a backup now."
-msgstr ""
+msgstr "Запустить резервное копирование сейчас."
 
 msgid "Schedule"
-msgstr ""
+msgstr "Расписание"
 
 msgid "Schedule automatic backups."
-msgstr ""
+msgstr "Настройка автоматического резервного копирования."
 
 msgid "Scheduled Backup"
-msgstr ""
+msgstr "Запланированное резервное копирование"
 
 msgid "Select a removable device ..."
-msgstr ""
+msgstr "Выберите съёмное устройство ..."
 
 msgid "Settings"
 msgstr "Настройки"
 
 msgid "Shared folder"
-msgstr ""
+msgstr "Общая папка"
 
 msgid "Show details for the selected backup (borg info / files)."
-msgstr ""
+msgstr "Показать детали выбранной копии (информация/файлы borg)."
 
 msgid "Show more output when checked."
-msgstr ""
+msgstr "Более подробный вывод при включении."
 
 msgid "Size"
-msgstr ""
+msgstr "Размер"
 
 msgid "Starting backup ..."
-msgstr ""
+msgstr "Запуск резервного копирования ..."
 
 msgid "Target device"
-msgstr ""
+msgstr "Целевое устройство"
 
 msgid "The field should only contain * or a comma separated list of values."
-msgstr ""
+msgstr "Поле должно содержать только * или список значений, разделённых запятыми."
 
 msgid "The location of the backup files."
-msgstr ""
+msgstr "Расположение файлов резервных копий."
 
 msgid ""
 "This will ERASE the selected device and write the recovery bundle to it. "
 "Continue?"
-msgstr ""
+msgstr "ВЫБРАННОЕ УСТРОЙСТВО БУДЕТ СТЁРТО, и на него будет записан набор для восстановления. Продолжить?"
 
 msgid ""
 "This will permanently delete all but the {{ keep }} most recent backups. "
 "Continue?"
-msgstr ""
+msgstr "Будут безвозвратно удалены все копии, кроме {{ keep }} самых свежих. Продолжить?"
 
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
 "separate additional entries with a space. Example<br />--exclude=/pool "
 "--exclude=/test<br />Warning!!  You can break the backup with wrong options."
-msgstr ""
+msgstr "Чтобы исключить дополнительные каталоги, добавьте --exclude= перед каждым каталогом и разделяйте записи пробелом. Пример<br />--exclude=/pool --exclude=/test<br />Осторожно!! Неверные параметры могут сломать резервное копирование."
 
 msgid "Updated backup settings."
-msgstr ""
+msgstr "Настройки резервного копирования обновлены."
 
 msgid "Verbose output"
-msgstr ""
+msgstr "Подробный вывод"
 
 msgid "Volume label"
-msgstr ""
+msgstr "Метка тома"
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -218,16 +218,16 @@ msgid ""
 "within OpenMediaVault because it overwrites the disk the system boots from. "
 "Boot a live/rescue environment, open this device and run 'sudo ./omv-"
 "restore-helper auto'."
-msgstr ""
+msgstr "Записывает набор восстановления (выбранную резервную копию, утилиту восстановления, её манифест и README) на съёмное USB-устройство. Восстановление нельзя выполнить изнутри OpenMediaVault — оно затирает диск, с которого загружается система. Загрузите live/rescue-среду, откройте это устройство и выполните 'sudo ./omv-restore-helper auto'."
 
 msgid "Write the selected backup to a removable recovery USB device."
-msgstr ""
+msgstr "Записывает выбранную резервную копию на съёмное USB-устройство восстановления."
 
 msgid "borgbackup"
-msgstr ""
+msgstr "borgbackup"
 
 msgid "dd"
-msgstr "dd - dataset definition"
+msgstr "dd"
 
 msgid ""
 "dd - use dd to clone the OS partition to a compressed image file.<br />dd "
@@ -235,24 +235,24 @@ msgid ""
 "/>fsarchiver - use fsarchiver to clone the OS partition to an archive "
 "file<br />borgbackup - use borgbackup to backup system to an archive file<br"
 " />rsync - use rsync to sync files to destination directory"
-msgstr ""
+msgstr "dd — клонирование системного раздела в сжатый файл образа через dd.<br />dd full disk — клонирование всего диска в сжатый файл образа через dd.<br />fsarchiver — клонирование системного раздела в архив через fsarchiver<br />borgbackup — резервная копия системы в архив через borgbackup<br />rsync — синхронизация файлов с каталогом назначения через rsync"
 
 msgid "dd full disk"
-msgstr ""
+msgstr "dd — весь диск"
 
 msgid "exFAT (cross-platform)"
-msgstr ""
+msgstr "exFAT (кроссплатформенно)"
 
 msgid ""
 "exFAT is also readable on Windows/macOS - useful for writing an SBC image "
 "from another computer."
-msgstr ""
+msgstr "exFAT также читается в Windows/macOS — удобно для записи образа SBC с другого компьютера."
 
 msgid "ext4 (Linux)"
-msgstr ""
+msgstr "ext4 (Linux)"
 
 msgid "fsarchiver"
-msgstr "fsarchiver - File System Archiver"
+msgstr "fsarchiver"
 
 msgid "rsync"
-msgstr "rsync - Remote Synchronization"
+msgstr "rsync"
