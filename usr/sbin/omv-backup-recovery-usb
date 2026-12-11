@@ -17,6 +17,14 @@
 . /etc/default/openmediavault
 . /usr/share/openmediavault/scripts/helper-functions
 
+# Fallback defaults in case the plugin's settings are missing from
+# /etc/default/openmediavault (they are only written by postinst).
+: "${OMV_BACKUP_DIR_NAME:=omvbackup}"
+: "${OMV_BACKUP_FILE_PREFIX:=backup-omv}"
+: "${OMV_BACKUP_MAX_DEPTH:=1}"
+: "${OMV_BACKUP_FSA_COMP_LEVEL:=2}"
+: "${OMV_BACKUP_ZSTD_ADAPT:=0}"
+
 logFile="/var/log/omv-backup.log"
 
 _log()
