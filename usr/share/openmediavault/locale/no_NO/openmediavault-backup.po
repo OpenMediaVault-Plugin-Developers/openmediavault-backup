@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-13 15:29+0000\n"
+"POT-Creation-Date: 2026-12-21 18:49+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Norwegian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/no/)\n"
@@ -18,6 +18,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Action"
+msgstr ""
+
+msgid ""
+"An email message with the command output (if any produced) is send to the "
+"user who performs the job."
+msgstr ""
+
+msgid "April"
+msgstr ""
+
+msgid "At reboot"
+msgstr ""
+
+msgid "August"
 msgstr ""
 
 msgid "Backup"
@@ -35,10 +49,28 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
+msgid "Certain date"
+msgstr ""
+
+msgid "Comment"
+msgstr ""
+
+msgid "Daily"
+msgstr ""
+
 msgid "Date"
 msgstr ""
 
 msgid "Date & Time"
+msgstr ""
+
+msgid "Day of month"
+msgstr ""
+
+msgid "Day of week"
+msgstr ""
+
+msgid "December"
 msgstr ""
 
 msgid ""
@@ -56,7 +88,22 @@ msgstr ""
 msgid "Edit scheduled backup."
 msgstr ""
 
+msgid "Enabled"
+msgstr ""
+
+msgid "Every N day of month"
+msgstr ""
+
+msgid "Every N hour"
+msgstr ""
+
+msgid "Every N minute"
+msgstr ""
+
 msgid "Extra options"
+msgstr ""
+
+msgid "February"
 msgstr ""
 
 msgid "Filesystem"
@@ -72,10 +119,24 @@ msgid ""
 "For advanced users only - Do not use unless exact root device is known."
 msgstr ""
 
+msgid "Friday"
+msgstr ""
+
+msgid "Hour"
+msgstr ""
+
+msgid "Hourly"
+msgstr ""
+
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
 "deletes backups older than X days; 'By count' keeps only the X most recent "
 "backup sets."
+msgstr ""
+
+msgid ""
+"If a password is specified, backup will be encrypted. Must be between 6 and "
+"64 characters."
 msgstr ""
 
 msgid ""
@@ -87,6 +148,15 @@ msgstr ""
 msgid "Info"
 msgstr ""
 
+msgid "January"
+msgstr ""
+
+msgid "July"
+msgstr ""
+
+msgid "June"
+msgstr ""
+
 msgid "Keep"
 msgstr ""
 
@@ -96,15 +166,39 @@ msgstr ""
 msgid "Keep by count (number of backups)"
 msgstr ""
 
+msgid "March"
+msgstr ""
+
+msgid "May"
+msgstr ""
+
 msgid "Message"
 msgstr ""
 
 msgid "Method"
 msgstr ""
 
+msgid "Minute"
+msgstr ""
+
+msgid "Monday"
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Monthly"
+msgstr ""
+
+msgid "November"
+msgstr ""
+
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
 "is deleted."
+msgstr ""
+
+msgid "October"
 msgstr ""
 
 msgid ""
@@ -145,6 +239,9 @@ msgstr ""
 msgid "Run a backup now."
 msgstr ""
 
+msgid "Saturday"
+msgstr ""
+
 msgid "Schedule"
 msgstr ""
 
@@ -155,6 +252,12 @@ msgid "Scheduled Backup"
 msgstr ""
 
 msgid "Select a removable device ..."
+msgstr ""
+
+msgid "Send command output via email"
+msgstr ""
+
+msgid "September"
 msgstr ""
 
 msgid "Settings"
@@ -173,6 +276,9 @@ msgid "Size"
 msgstr ""
 
 msgid "Starting backup ..."
+msgstr ""
+
+msgid "Sunday"
 msgstr ""
 
 msgid "Target device"
@@ -194,10 +300,19 @@ msgid ""
 "Continue?"
 msgstr ""
 
+msgid "Thursday"
+msgstr ""
+
+msgid "Time of execution"
+msgstr ""
+
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
 "separate additional entries with a space. Example<br />--exclude=/pool "
 "--exclude=/test<br />Warning!!  You can break the backup with wrong options."
+msgstr ""
+
+msgid "Tuesday"
 msgstr ""
 
 msgid "Updated backup settings."
@@ -209,6 +324,12 @@ msgstr ""
 msgid "Volume label"
 msgstr ""
 
+msgid "Wednesday"
+msgstr ""
+
+msgid "Weekly"
+msgstr ""
+
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
 "manifest and a README) to a removable USB device. A restore cannot run from "
@@ -218,6 +339,9 @@ msgid ""
 msgstr ""
 
 msgid "Write the selected backup to a removable recovery USB device."
+msgstr ""
+
+msgid "Yearly"
 msgstr ""
 
 msgid "borgbackup"

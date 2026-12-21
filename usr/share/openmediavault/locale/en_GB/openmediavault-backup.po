@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-13 15:29+0000\n"
+"POT-Creation-Date: 2026-12-21 18:49+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>, 2015,2017,2019-2023,2026\n"
 "Language-Team: English (United Kingdom) (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/en_GB/)\n"
@@ -20,6 +20,20 @@ msgstr ""
 
 msgid "Action"
 msgstr "Action"
+
+msgid ""
+"An email message with the command output (if any produced) is send to the "
+"user who performs the job."
+msgstr ""
+
+msgid "April"
+msgstr ""
+
+msgid "At reboot"
+msgstr ""
+
+msgid "August"
+msgstr ""
 
 msgid "Backup"
 msgstr "Backup"
@@ -36,11 +50,29 @@ msgstr "Backup settings (shared folder, method, retention)."
 msgid "Cancel"
 msgstr "Cancel"
 
+msgid "Certain date"
+msgstr ""
+
+msgid "Comment"
+msgstr ""
+
+msgid "Daily"
+msgstr ""
+
 msgid "Date"
 msgstr "Date"
 
 msgid "Date & Time"
 msgstr "Date & Time"
+
+msgid "Day of month"
+msgstr ""
+
+msgid "Day of week"
+msgstr ""
+
+msgid "December"
+msgstr ""
 
 msgid ""
 "Delete old backups now, keeping only the most recent ones. Old backups are "
@@ -57,8 +89,23 @@ msgstr "Delete old backups, keeping only the most recent ones."
 msgid "Edit scheduled backup."
 msgstr "Edit scheduled backup."
 
+msgid "Enabled"
+msgstr ""
+
+msgid "Every N day of month"
+msgstr ""
+
+msgid "Every N hour"
+msgstr ""
+
+msgid "Every N minute"
+msgstr ""
+
 msgid "Extra options"
 msgstr "Extra options"
+
+msgid "February"
+msgstr ""
 
 msgid "Filesystem"
 msgstr "Filesystem"
@@ -73,11 +120,25 @@ msgid ""
 "For advanced users only - Do not use unless exact root device is known."
 msgstr "For advanced users only - Do not use unless exact root device is known."
 
+msgid "Friday"
+msgstr ""
+
+msgid "Hour"
+msgstr ""
+
+msgid "Hourly"
+msgstr ""
+
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
 "deletes backups older than X days; 'By count' keeps only the X most recent "
 "backup sets."
 msgstr "How the Keep value is interpreted when old backups are purged. 'By age' deletes backups older than X days; 'By count' keeps only the X most recent backup sets."
+
+msgid ""
+"If a password is specified, backup will be encrypted. Must be between 6 and "
+"64 characters."
+msgstr ""
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
@@ -88,6 +149,15 @@ msgstr "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by
 msgid "Info"
 msgstr "Info"
 
+msgid "January"
+msgstr ""
+
+msgid "July"
+msgstr ""
+
+msgid "June"
+msgstr ""
+
 msgid "Keep"
 msgstr "Keep"
 
@@ -97,16 +167,40 @@ msgstr "Keep by age (days)"
 msgid "Keep by count (number of backups)"
 msgstr "Keep by count (number of backups)"
 
+msgid "March"
+msgstr ""
+
+msgid "May"
+msgstr ""
+
 msgid "Message"
 msgstr "Message"
 
 msgid "Method"
 msgstr "Method"
 
+msgid "Minute"
+msgstr ""
+
+msgid "Monday"
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Monthly"
+msgstr ""
+
+msgid "November"
+msgstr ""
+
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
 "is deleted."
 msgstr "Number of most recent backup sets (borg archives) to keep. Everything older is deleted."
+
+msgid "October"
+msgstr ""
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
@@ -146,6 +240,9 @@ msgstr "Root device"
 msgid "Run a backup now."
 msgstr "Run a backup now."
 
+msgid "Saturday"
+msgstr ""
+
 msgid "Schedule"
 msgstr "Schedule"
 
@@ -157,6 +254,12 @@ msgstr "Scheduled Backup"
 
 msgid "Select a removable device ..."
 msgstr "Select a removable device ..."
+
+msgid "Send command output via email"
+msgstr ""
+
+msgid "September"
+msgstr ""
 
 msgid "Settings"
 msgstr "Settings"
@@ -175,6 +278,9 @@ msgstr "Size"
 
 msgid "Starting backup ..."
 msgstr "Starting backup ..."
+
+msgid "Sunday"
+msgstr ""
 
 msgid "Target device"
 msgstr "Target device"
@@ -195,11 +301,20 @@ msgid ""
 "Continue?"
 msgstr "This will permanently delete all but the {{ keep }} most recent backups. Continue?"
 
+msgid "Thursday"
+msgstr ""
+
+msgid "Time of execution"
+msgstr ""
+
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
 "separate additional entries with a space. Example<br />--exclude=/pool "
 "--exclude=/test<br />Warning!!  You can break the backup with wrong options."
 msgstr "To exclude addition directories, add --exclude= before each directory and separate additional entries with a space. Example<br />--exclude=/pool --exclude=/test<br />Warning!!  You can break the backup with the wrong options."
+
+msgid "Tuesday"
+msgstr ""
 
 msgid "Updated backup settings."
 msgstr "Updated backup settings."
@@ -209,6 +324,12 @@ msgstr "Verbose output"
 
 msgid "Volume label"
 msgstr "Volume label"
+
+msgid "Wednesday"
+msgstr ""
+
+msgid "Weekly"
+msgstr ""
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -220,6 +341,9 @@ msgstr "Write a recovery bundle (the selected backup, the restore helper, its ma
 
 msgid "Write the selected backup to a removable recovery USB device."
 msgstr "Write the selected backup to a removable recovery USB device."
+
+msgid "Yearly"
+msgstr ""
 
 msgid "borgbackup"
 msgstr "borgbackup"

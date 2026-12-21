@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-13 15:29+0000\n"
+"POT-Creation-Date: 2026-12-21 18:49+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
 "Last-Translator: songming <by@songming.me>, 2014-2016,2018,2020-2023,2026\n"
 "Language-Team: Chinese (China) (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/zh_CN/)\n"
@@ -20,6 +20,20 @@ msgstr ""
 
 msgid "Action"
 msgstr "激活"
+
+msgid ""
+"An email message with the command output (if any produced) is send to the "
+"user who performs the job."
+msgstr ""
+
+msgid "April"
+msgstr ""
+
+msgid "At reboot"
+msgstr ""
+
+msgid "August"
+msgstr ""
 
 msgid "Backup"
 msgstr "备份"
@@ -36,11 +50,29 @@ msgstr "备份设置（共享文件夹，方法，留存）。"
 msgid "Cancel"
 msgstr "取消"
 
+msgid "Certain date"
+msgstr ""
+
+msgid "Comment"
+msgstr ""
+
+msgid "Daily"
+msgstr ""
+
 msgid "Date"
 msgstr "日期"
 
 msgid "Date & Time"
 msgstr "日期 & 时间"
+
+msgid "Day of month"
+msgstr ""
+
+msgid "Day of week"
+msgstr ""
+
+msgid "December"
+msgstr ""
 
 msgid ""
 "Delete old backups now, keeping only the most recent ones. Old backups are "
@@ -57,8 +89,23 @@ msgstr "删除旧的备份，只保留最新的几个。"
 msgid "Edit scheduled backup."
 msgstr "编辑计划任务。"
 
+msgid "Enabled"
+msgstr ""
+
+msgid "Every N day of month"
+msgstr ""
+
+msgid "Every N hour"
+msgstr ""
+
+msgid "Every N minute"
+msgstr ""
+
 msgid "Extra options"
 msgstr "扩展选项"
+
+msgid "February"
+msgstr ""
 
 msgid "Filesystem"
 msgstr "文件系统"
@@ -73,11 +120,25 @@ msgid ""
 "For advanced users only - Do not use unless exact root device is known."
 msgstr "高级用户设置 - 如果启动设备没确定不要使用高级设置。"
 
+msgid "Friday"
+msgstr ""
+
+msgid "Hour"
+msgstr ""
+
+msgid "Hourly"
+msgstr ""
+
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
 "deletes backups older than X days; 'By count' keeps only the X most recent "
 "backup sets."
 msgstr "在清理旧备份时，保留值是如何被解读的。“按时间”会删除超过 X 天的备份；“按数量”只保留最近的 X 个备份集。"
+
+msgid ""
+"If a password is specified, backup will be encrypted. Must be between 6 and "
+"64 characters."
+msgstr ""
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
@@ -88,6 +149,15 @@ msgstr "在“按时间”模式下，这会保留 X 天的备份（使用 find 
 msgid "Info"
 msgstr "信息"
 
+msgid "January"
+msgstr ""
+
+msgid "July"
+msgstr ""
+
+msgid "June"
+msgstr ""
+
 msgid "Keep"
 msgstr "保留备份"
 
@@ -97,16 +167,40 @@ msgstr "按时间保留（天数）"
 msgid "Keep by count (number of backups)"
 msgstr "按数量保留（备份数量）"
 
+msgid "March"
+msgstr ""
+
+msgid "May"
+msgstr ""
+
 msgid "Message"
 msgstr "消息"
 
 msgid "Method"
 msgstr "方法"
 
+msgid "Minute"
+msgstr ""
+
+msgid "Monday"
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Monthly"
+msgstr ""
+
+msgid "November"
+msgstr ""
+
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
 "is deleted."
 msgstr "要保留的最新备份集（borg存档）数量。所有更早的都会被删除。"
+
+msgid "October"
+msgstr ""
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
@@ -146,6 +240,9 @@ msgstr "启动设备"
 msgid "Run a backup now."
 msgstr "立即运行备份"
 
+msgid "Saturday"
+msgstr ""
+
 msgid "Schedule"
 msgstr "计划任务"
 
@@ -157,6 +254,12 @@ msgstr "计划备份任务"
 
 msgid "Select a removable device ..."
 msgstr "选择一个可卸载设备 ..."
+
+msgid "Send command output via email"
+msgstr ""
+
+msgid "September"
+msgstr ""
 
 msgid "Settings"
 msgstr "设置"
@@ -175,6 +278,9 @@ msgstr "大小"
 
 msgid "Starting backup ..."
 msgstr "开始备份 ..."
+
+msgid "Sunday"
+msgstr ""
 
 msgid "Target device"
 msgstr "目标设备"
@@ -195,11 +301,20 @@ msgid ""
 "Continue?"
 msgstr "这将永久删除除了最近 {{ keep }} 个备份之外的所有备份。是否继续？"
 
+msgid "Thursday"
+msgstr ""
+
+msgid "Time of execution"
+msgstr ""
+
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
 "separate additional entries with a space. Example<br />--exclude=/pool "
 "--exclude=/test<br />Warning!!  You can break the backup with wrong options."
 msgstr "若要排除文件夹，在排除文件夹路径前添加  --exclude=，多个文件夹使用空格分开，例如<br />--exclude=/pool --exclude=/test<br />，警告，若配置错误会造成备份失败。"
+
+msgid "Tuesday"
+msgstr ""
 
 msgid "Updated backup settings."
 msgstr "更新备份设置。"
@@ -209,6 +324,12 @@ msgstr "详细输出"
 
 msgid "Volume label"
 msgstr "卷标签"
+
+msgid "Wednesday"
+msgstr ""
+
+msgid "Weekly"
+msgstr ""
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -220,6 +341,9 @@ msgstr "将恢复包（选定的备份、恢复助手、其清单和 README）�
 
 msgid "Write the selected backup to a removable recovery USB device."
 msgstr "把选中的备份写入可卸载的恢复 USB 设备。"
+
+msgid "Yearly"
+msgstr ""
 
 msgid "borgbackup"
 msgstr "borgbackup"
