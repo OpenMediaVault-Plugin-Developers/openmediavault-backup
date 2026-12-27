@@ -339,8 +339,9 @@ case ${method} in
     fstrim /
     _log "Starting dd backup ..."
     zstd "${zstd_opts[@]}" ${vb} -v -o "${backupDir}/${OMV_BACKUP_FILE_PREFIX}-${date}.dd.zst" <"${devicefile}"
-    if [[ $? -gt 0 ]]; then
-      _log_error "zstd exit code = $?"
+    rc=$?
+    if [[ ${rc} -gt 0 ]]; then
+      _log_error "zstd exit code = ${rc}"
       _log_error "dd backup failed!"
       exit 14
     else
@@ -352,10 +353,11 @@ case ${method} in
       fstrim /boot/
       _log "Starting dd backup of boot partition ..."
       zstd "${zstd_opts[@]}" ${vb} -o "${backupDir}/${OMV_BACKUP_FILE_PREFIX}-${date}_boot.dd.zst" <"${bootpart}"
-      if [ $? -eq 0 ]; then
+      rc=$?
+      if [ ${rc} -eq 0 ]; then
         _log "dd backup of boot partition complete."
       else
-        _log_error "zstd exit code = $?"
+        _log_error "zstd exit code = ${rc}"
         _log_error "dd backup of boot partition failed!"
         exit 15
       fi
@@ -378,8 +380,9 @@ case ${method} in
     done
     _log "Starting dd full disk ..."
     zstd "${zstd_opts[@]}" ${vb} -o "${backupDir}/${OMV_BACKUP_FILE_PREFIX}-${date}.ddfull.zst" < "${root}"
-    if [[ $? -gt 0 ]]; then
-      _log_error "zstd exit code = $?"
+    rc=$?
+    if [[ ${rc} -gt 0 ]]; then
+      _log_error "zstd exit code = ${rc}"
       _log_error "dd full disk backup failed!"
       exit 16
     else
