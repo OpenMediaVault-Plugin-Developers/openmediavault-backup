@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:49+0000\n"
+"POT-Creation-Date: 2026-12-27 14:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -183,6 +183,12 @@ msgid "October"
 msgstr ""
 
 msgid "Only removable/USB disks are listed. ALL DATA on the selected device will be erased."
+msgstr ""
+
+msgid "Only send email on error"
+msgstr ""
+
+msgid "Only send the scheduled backup email if there was an error or warning. Requires 'Send command output via email' to be enabled in the schedule."
 msgstr ""
 
 msgid "Password"

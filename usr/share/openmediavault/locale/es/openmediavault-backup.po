@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:49+0000\n"
+"POT-Creation-Date: 2026-12-27 14:33+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
 "Last-Translator: Heather Freelig, 2026\n"
 "Language-Team: Spanish (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/es/)\n"
@@ -25,16 +25,16 @@ msgstr "Acción"
 msgid ""
 "An email message with the command output (if any produced) is send to the "
 "user who performs the job."
-msgstr ""
+msgstr "Se envía un mensaje de correo electrónico con la salida del comando (si se produce alguna) al usuario que ejecuta la tarea."
 
 msgid "April"
-msgstr ""
+msgstr "Abril"
 
 msgid "At reboot"
-msgstr ""
+msgstr "Al reiniciar"
 
 msgid "August"
-msgstr ""
+msgstr "Agosto"
 
 msgid "Backup"
 msgstr "Copia de seguridad"
@@ -52,13 +52,13 @@ msgid "Cancel"
 msgstr "Cancelar"
 
 msgid "Certain date"
-msgstr ""
+msgstr "Fecha determinada"
 
 msgid "Comment"
-msgstr ""
+msgstr "Comentario"
 
 msgid "Daily"
-msgstr ""
+msgstr "Diario"
 
 msgid "Date"
 msgstr "Fecha"
@@ -67,13 +67,13 @@ msgid "Date & Time"
 msgstr "Fecha y hora"
 
 msgid "Day of month"
-msgstr ""
+msgstr "Día del mes"
 
 msgid "Day of week"
-msgstr ""
+msgstr "Día de la semana"
 
 msgid "December"
-msgstr ""
+msgstr "Diciembre"
 
 msgid ""
 "Delete old backups now, keeping only the most recent ones. Old backups are "
@@ -91,22 +91,22 @@ msgid "Edit scheduled backup."
 msgstr "Editar copia de seguridad programada."
 
 msgid "Enabled"
-msgstr ""
+msgstr "Habilitado"
 
 msgid "Every N day of month"
-msgstr ""
+msgstr "Cada N días del mes"
 
 msgid "Every N hour"
-msgstr ""
+msgstr "Cada N horas"
 
 msgid "Every N minute"
-msgstr ""
+msgstr "Cada N minutos"
 
 msgid "Extra options"
 msgstr "Opciones adicionales"
 
 msgid "February"
-msgstr ""
+msgstr "Febrero"
 
 msgid "Filesystem"
 msgstr "Sistema de archivos"
@@ -122,13 +122,13 @@ msgid ""
 msgstr "Solo para usuarios avanzados: no lo use a menos que conozca el dispositivo raíz exacto."
 
 msgid "Friday"
-msgstr ""
+msgstr "Viernes"
 
 msgid "Hour"
-msgstr ""
+msgstr "Hora"
 
 msgid "Hourly"
-msgstr ""
+msgstr "Cada hora"
 
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
@@ -139,7 +139,7 @@ msgstr "Cómo se interpreta el valor de Conservar cuando se purgan las copias de
 msgid ""
 "If a password is specified, backup will be encrypted. Must be between 6 and "
 "64 characters."
-msgstr ""
+msgstr "Si se especifica una contraseña, la copia de seguridad se cifrará. Debe tener entre 6 y 64 caracteres."
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
@@ -151,13 +151,13 @@ msgid "Info"
 msgstr "Información"
 
 msgid "January"
-msgstr ""
+msgstr "Enero"
 
 msgid "July"
-msgstr ""
+msgstr "Julio"
 
 msgid "June"
-msgstr ""
+msgstr "Junio"
 
 msgid "Keep"
 msgstr "Conservar"
@@ -169,10 +169,10 @@ msgid "Keep by count (number of backups)"
 msgstr "Conservar por cantidad (número de copias de seguridad)"
 
 msgid "March"
-msgstr ""
+msgstr "Marzo"
 
 msgid "May"
-msgstr ""
+msgstr "Mayo"
 
 msgid "Message"
 msgstr "Mensaje"
@@ -181,19 +181,19 @@ msgid "Method"
 msgstr "Método"
 
 msgid "Minute"
-msgstr ""
+msgstr "Minuto"
 
 msgid "Monday"
-msgstr ""
+msgstr "Lunes"
 
 msgid "Month"
-msgstr ""
+msgstr "Mes"
 
 msgid "Monthly"
-msgstr ""
+msgstr "Mensual"
 
 msgid "November"
-msgstr ""
+msgstr "Noviembre"
 
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
@@ -201,12 +201,20 @@ msgid ""
 msgstr "Número de conjuntos de copias de seguridad más recientes (archivos borg) que se conservarán. Todo lo más antiguo se elimina."
 
 msgid "October"
-msgstr ""
+msgstr "Octubre"
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
 " erased."
 msgstr "Solo se enumeran los discos extraíbles/USB. SE BORRARÁN TODOS LOS DATOS del dispositivo seleccionado."
+
+msgid "Only send email on error"
+msgstr ""
+
+msgid ""
+"Only send the scheduled backup email if there was an error or warning. "
+"Requires 'Send command output via email' to be enabled in the schedule."
+msgstr ""
 
 msgid "Password"
 msgstr "Contraseña"
@@ -242,7 +250,7 @@ msgid "Run a backup now."
 msgstr "Ejecutar una copia de seguridad ahora."
 
 msgid "Saturday"
-msgstr ""
+msgstr "Sábado"
 
 msgid "Schedule"
 msgstr "Programación"
@@ -257,10 +265,10 @@ msgid "Select a removable device ..."
 msgstr "Seleccione un dispositivo extraíble ..."
 
 msgid "Send command output via email"
-msgstr ""
+msgstr "Enviar la salida del comando por correo electrónico"
 
 msgid "September"
-msgstr ""
+msgstr "Septiembre"
 
 msgid "Settings"
 msgstr "Ajustes"
@@ -281,7 +289,7 @@ msgid "Starting backup ..."
 msgstr "Iniciando copia de seguridad ..."
 
 msgid "Sunday"
-msgstr ""
+msgstr "Domingo"
 
 msgid "Target device"
 msgstr "Dispositivo de destino"
@@ -303,10 +311,10 @@ msgid ""
 msgstr "Esto eliminará permanentemente todas las copias de seguridad excepto las {{ keep }} más recientes. ¿Continuar?"
 
 msgid "Thursday"
-msgstr ""
+msgstr "Jueves"
 
 msgid "Time of execution"
-msgstr ""
+msgstr "Hora de ejecución"
 
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
@@ -315,7 +323,7 @@ msgid ""
 msgstr "Para excluir directorios adicionales, agregue --exclude= antes de cada directorio y separe las entradas adicionales con un espacio. Ejemplo<br />--exclude=/pool --exclude=/test<br />¡¡Advertencia!! Puede dañar la copia de seguridad con opciones incorrectas."
 
 msgid "Tuesday"
-msgstr ""
+msgstr "Martes"
 
 msgid "Updated backup settings."
 msgstr "Ajustes de copia de seguridad actualizados."
@@ -327,10 +335,10 @@ msgid "Volume label"
 msgstr "Etiqueta de volumen"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "Miércoles"
 
 msgid "Weekly"
-msgstr ""
+msgstr "Semanal"
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -344,7 +352,7 @@ msgid "Write the selected backup to a removable recovery USB device."
 msgstr "Escribir la copia de seguridad seleccionada en un dispositivo USB de recuperación extraíble."
 
 msgid "Yearly"
-msgstr ""
+msgstr "Anual"
 
 msgid "borgbackup"
 msgstr "borgbackup"
@@ -358,7 +366,7 @@ msgid ""
 "/>fsarchiver - use fsarchiver to clone the OS partition to an archive "
 "file<br />borgbackup - use borgbackup to backup system to an archive file<br"
 " />rsync - use rsync to sync files to destination directory"
-msgstr "dd: use dd para clonar la partición del sistema operativo en un archivo de imagen comprimido. <br />dd disco completo: use dd para clonar toda la unidad en un archivo de imagen comprimido.<br />fsarchiver: use fsarchiver para clonar la partición del sistema operativo en un archivo comprimido<br />borgbackup: use borgbackup para realizar una copia de seguridad sistema a un archivo de almacenamiento <br />rsync: use rsync para sincronizar archivos con el directorio de destino"
+msgstr "dd - utilice dd para clonar la partición del sistema operativo en un archivo de imagen comprimido.<br />dd full disk - utilice dd para clonar toda la unidad en un archivo de imagen comprimido.<br />fsarchiver - utilice fsarchiver para clonar la partición del sistema operativo en un archivo de almacenamiento<br />borgbackup - utilice borgbackup para hacer una copia de seguridad del sistema en un archivo de almacenamiento<br />rsync - utilice rsync para sincronizar archivos con el directorio de destino"
 
 msgid "dd full disk"
 msgstr "dd full disk"

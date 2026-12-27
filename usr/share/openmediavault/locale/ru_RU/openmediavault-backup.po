@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:49+0000\n"
+"POT-Creation-Date: 2026-12-27 14:33+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2018\n"
 "Language-Team: Russian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/ru/)\n"
@@ -26,16 +26,16 @@ msgstr "Действие"
 msgid ""
 "An email message with the command output (if any produced) is send to the "
 "user who performs the job."
-msgstr ""
+msgstr "Пользователю, выполняющему задачу, отправляется электронное сообщение с выводом команды (если он был)."
 
 msgid "April"
-msgstr ""
+msgstr "Апрель"
 
 msgid "At reboot"
-msgstr ""
+msgstr "При перезагрузке"
 
 msgid "August"
-msgstr ""
+msgstr "Август"
 
 msgid "Backup"
 msgstr "Резервное копирование"
@@ -47,19 +47,19 @@ msgid "Backup set"
 msgstr "Набор резервных копий"
 
 msgid "Backup settings (shared folder, method, retention)."
-msgstr "Настройки резервного копирования (общая папка, метод, хранение)."
+msgstr "Настройки резервного копирования (общий каталог, метод, хранение)."
 
 msgid "Cancel"
 msgstr "Отмена"
 
 msgid "Certain date"
-msgstr ""
+msgstr "Определённая дата"
 
 msgid "Comment"
-msgstr ""
+msgstr "Комментарий"
 
 msgid "Daily"
-msgstr ""
+msgstr "Ежедневно"
 
 msgid "Date"
 msgstr "Дата"
@@ -68,13 +68,13 @@ msgid "Date & Time"
 msgstr "Дата и время"
 
 msgid "Day of month"
-msgstr ""
+msgstr "День месяца"
 
 msgid "Day of week"
-msgstr ""
+msgstr "День недели"
 
 msgid "December"
-msgstr ""
+msgstr "Декабрь"
 
 msgid ""
 "Delete old backups now, keeping only the most recent ones. Old backups are "
@@ -92,22 +92,22 @@ msgid "Edit scheduled backup."
 msgstr "Изменение запланированного резервного копирования."
 
 msgid "Enabled"
-msgstr ""
+msgstr "Включено"
 
 msgid "Every N day of month"
-msgstr ""
+msgstr "Каждый N-й день месяца"
 
 msgid "Every N hour"
-msgstr ""
+msgstr "Каждый N-й час"
 
 msgid "Every N minute"
-msgstr ""
+msgstr "Каждую N-ю минуту"
 
 msgid "Extra options"
 msgstr "Дополнительные параметры"
 
 msgid "February"
-msgstr ""
+msgstr "Февраль"
 
 msgid "Filesystem"
 msgstr "Файловая система"
@@ -123,13 +123,13 @@ msgid ""
 msgstr "Только для опытных пользователей — не используйте, если точно неизвестно корневое устройство."
 
 msgid "Friday"
-msgstr ""
+msgstr "Пятница"
 
 msgid "Hour"
-msgstr ""
+msgstr "Час"
 
 msgid "Hourly"
-msgstr ""
+msgstr "Ежечасно"
 
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
@@ -140,7 +140,7 @@ msgstr "Как интерпретируется значение «Хранит�
 msgid ""
 "If a password is specified, backup will be encrypted. Must be between 6 and "
 "64 characters."
-msgstr ""
+msgstr "Если указан пароль, резервная копия будет зашифрована. Длина пароля должна быть от 6 до 64 символов."
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
@@ -152,13 +152,13 @@ msgid "Info"
 msgstr "Информация"
 
 msgid "January"
-msgstr ""
+msgstr "Январь"
 
 msgid "July"
-msgstr ""
+msgstr "Июль"
 
 msgid "June"
-msgstr ""
+msgstr "Июнь"
 
 msgid "Keep"
 msgstr "Хранить"
@@ -170,10 +170,10 @@ msgid "Keep by count (number of backups)"
 msgstr "Хранить по количеству (число копий)"
 
 msgid "March"
-msgstr ""
+msgstr "Март"
 
 msgid "May"
-msgstr ""
+msgstr "Май"
 
 msgid "Message"
 msgstr "Сообщение"
@@ -182,19 +182,19 @@ msgid "Method"
 msgstr "Метод"
 
 msgid "Minute"
-msgstr ""
+msgstr "Минута"
 
 msgid "Monday"
-msgstr ""
+msgstr "Понедельник"
 
 msgid "Month"
-msgstr ""
+msgstr "Месяц"
 
 msgid "Monthly"
-msgstr ""
+msgstr "Ежемесячно"
 
 msgid "November"
-msgstr ""
+msgstr "Ноябрь"
 
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
@@ -202,12 +202,20 @@ msgid ""
 msgstr "Сколько самых свежих наборов (архивов borg) хранить. Всё более старое удаляется."
 
 msgid "October"
-msgstr ""
+msgstr "Октябрь"
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
 " erased."
 msgstr "Показаны только съёмные/USB-диски. ВСЕ ДАННЫЕ на выбранном устройстве будут стёрты."
+
+msgid "Only send email on error"
+msgstr ""
+
+msgid ""
+"Only send the scheduled backup email if there was an error or warning. "
+"Requires 'Send command output via email' to be enabled in the schedule."
+msgstr ""
 
 msgid "Password"
 msgstr "Пароль"
@@ -243,7 +251,7 @@ msgid "Run a backup now."
 msgstr "Запустить резервное копирование сейчас."
 
 msgid "Saturday"
-msgstr ""
+msgstr "Суббота"
 
 msgid "Schedule"
 msgstr "Расписание"
@@ -258,16 +266,16 @@ msgid "Select a removable device ..."
 msgstr "Выберите съёмное устройство ..."
 
 msgid "Send command output via email"
-msgstr ""
+msgstr "Отправлять вывод команды по электронной почте"
 
 msgid "September"
-msgstr ""
+msgstr "Сентябрь"
 
 msgid "Settings"
 msgstr "Настройки"
 
 msgid "Shared folder"
-msgstr "Общая папка"
+msgstr "Общий каталог"
 
 msgid "Show details for the selected backup (borg info / files)."
 msgstr "Показать детали выбранной копии (информация/файлы borg)."
@@ -282,7 +290,7 @@ msgid "Starting backup ..."
 msgstr "Запуск резервного копирования ..."
 
 msgid "Sunday"
-msgstr ""
+msgstr "Воскресенье"
 
 msgid "Target device"
 msgstr "Целевое устройство"
@@ -304,10 +312,10 @@ msgid ""
 msgstr "Будут безвозвратно удалены все копии, кроме {{ keep }} самых свежих. Продолжить?"
 
 msgid "Thursday"
-msgstr ""
+msgstr "Четверг"
 
 msgid "Time of execution"
-msgstr ""
+msgstr "Время выполнения"
 
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
@@ -316,7 +324,7 @@ msgid ""
 msgstr "Чтобы исключить дополнительные каталоги, добавьте --exclude= перед каждым каталогом и разделяйте записи пробелом. Пример<br />--exclude=/pool --exclude=/test<br />Осторожно!! Неверные параметры могут сломать резервное копирование."
 
 msgid "Tuesday"
-msgstr ""
+msgstr "Вторник"
 
 msgid "Updated backup settings."
 msgstr "Настройки резервного копирования обновлены."
@@ -328,10 +336,10 @@ msgid "Volume label"
 msgstr "Метка тома"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "Среда"
 
 msgid "Weekly"
-msgstr ""
+msgstr "Еженедельно"
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -345,7 +353,7 @@ msgid "Write the selected backup to a removable recovery USB device."
 msgstr "Записывает выбранную резервную копию на съёмное USB-устройство восстановления."
 
 msgid "Yearly"
-msgstr ""
+msgstr "Ежегодно"
 
 msgid "borgbackup"
 msgstr "borgbackup"
