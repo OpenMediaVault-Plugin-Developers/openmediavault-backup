@@ -1,3 +1,10 @@
+openmediavault-backup (8.1.3) stable; urgency=low
+
+  * Create temporary file for the scheduled backup output in /var/tmp
+  * Fix wrong zstd exit code in log when a dd or ddfull backup fails
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Sun, 27 Dec 2026 17:57:44 +0000
+
 openmediavault-backup (8.1.2) stable; urgency=low
 
   * Add setting to only send the scheduled backup email if there was an
