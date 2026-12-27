@@ -99,7 +99,7 @@ purgeOld()
 if [ "${1}" != "--show-output" ] && [ ! -t 1 ] &&
    [ "$(omv_config_get "/config/system/backup/onlyonerror")" = "1" ]; then
   # If no temporary file can be created, fall through to a normal run.
-  if outFile=$(mktemp); then
+  if outFile=$(mktemp -p /var/tmp); then
     trap 'rm -f "${outFile}"' EXIT
     # Keep draining the pipe if the file can't be written (e.g. disk full) so
     # that the backup itself is not interrupted.
