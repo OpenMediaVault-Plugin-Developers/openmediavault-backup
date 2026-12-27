@@ -36,6 +36,7 @@ if ! omv_config_exists "${SERVICE_XPATH}"; then
     omv_config_add_key "${SERVICE_XPATH}" "keepmode" "days"
     omv_config_add_key "${SERVICE_XPATH}" "passwd" ""
     omv_config_add_key "${SERVICE_XPATH}" "verbose" ""
+    omv_config_add_key "${SERVICE_XPATH}" "onlyonerror" "0"
 fi
 
 # add or re-add cron job

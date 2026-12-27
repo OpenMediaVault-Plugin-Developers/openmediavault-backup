@@ -8,7 +8,7 @@
 # License version 3. This program is licensed "as is" without any
 # warranty of any kind, whether express or implied.
 #
-# version: 1.4.0
+# version: 1.5.0
 #
 
 . /etc/default/openmediavault
@@ -37,7 +37,7 @@ logFile="${logDir}/omv-backup.log"
 # Shim to write messages to stdout and to the logfile.
 _log_export()
 {
-  echo "[$(date +'%Y-%m-%d %H:%M:%S%z')] [backup] ${msg}" | tee -a ${logFile} >&2
+  echo "[$(date +'%Y-%m-%d %H:%M:%S%z')] [backup] ${1}" | tee -a ${logFile} >&2
 }
 
 _log()
@@ -91,6 +91,30 @@ purgeOld()
     fi
   fi
 }
+
+# With "Only send email on error" enabled, a non-interactive run (cron) holds
+# back its output and prints it only if there was an error or warning, because
+# cron jobs without output do not send an email. The log file is always written.
+# Use --show-output to always print the output (used by the web interface).
+if [ "${1}" != "--show-output" ] && [ ! -t 1 ] &&
+   [ "$(omv_config_get "/config/system/backup/onlyonerror")" = "1" ]; then
+  # If no temporary file can be created, fall through to a normal run.
+  if outFile=$(mktemp); then
+    trap 'rm -f "${outFile}"' EXIT
+    # Keep draining the pipe if the file can't be written (e.g. disk full) so
+    # that the backup itself is not interrupted.
+    "${0}" --show-output 2>&1 | { cat > "${outFile}" || { cat > /dev/null; false; }; }
+    rcs=("${PIPESTATUS[@]}")
+    if [ ${rcs[0]} -ne 0 ] || [ ${rcs[1]} -ne 0 ] ||
+       grep -aqE '\[[^]]+\] \[(backup|purge)\] \[(WARNING|ERROR)\]' "${outFile}"; then
+      cat "${outFile}"
+      if [ ${rcs[1]} -ne 0 ]; then
+        echo "The output is incomplete. See ${logFile}."
+      fi
+    fi
+    exit ${rcs[0]}
+  fi
+fi
 
 gen_opts_array() {
   local -n opts_array="$1"

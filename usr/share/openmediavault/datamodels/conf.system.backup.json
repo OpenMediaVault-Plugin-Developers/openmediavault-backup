@@ -64,6 +64,10 @@
     },
     "verbose": {
       "type": "boolean"
+    },
+    "onlyonerror": {
+      "type": "boolean",
+      "default": false
     }
   }
 }

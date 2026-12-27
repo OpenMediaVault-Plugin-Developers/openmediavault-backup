@@ -120,6 +120,11 @@ data:
               arg0:
                 prop: method
               arg1: "borg"
+      - type: checkbox
+        name: onlyonerror
+        label: _("Only send email on error")
+        value: false
+        hint: _("Only send the scheduled backup email if there was an error or warning. Requires 'Send command output via email' to be enabled in the schedule.")
     buttons:
       - template: submit
         execute:

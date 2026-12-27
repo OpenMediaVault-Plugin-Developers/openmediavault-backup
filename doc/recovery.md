@@ -57,6 +57,7 @@ other methods they are the dated backup sets. Its toolbar provides:
 | **Keep** | Days of backups to retain (auto-purged with `find -mtime` after each run). `0` disables purging. |
 | **Password** | If set, encrypts `fsarchiver`/`borg` archives (6–64 chars). |
 | **Verbose output** | More detail in the log / progress. |
+| **Only send email on error** | Scheduled backups only send an email if there was an error or warning. Requires **Send command output via email** in the schedule. |
 
 The backup log is at `/var/log/omv-backup.log`.
 

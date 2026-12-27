@@ -69,6 +69,10 @@
         "verbose": {
           "type": "boolean",
           "required": false
+        },
+        "onlyonerror": {
+          "type": "boolean",
+          "required": false
         }
       }
     }
