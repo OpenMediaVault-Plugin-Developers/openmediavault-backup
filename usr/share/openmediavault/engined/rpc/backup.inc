@@ -73,11 +73,14 @@ class OMVRpcServiceBackup extends \OMV\Rpc\ServiceAbstract
         return $this->execBgProc(function($bgStatusFilename, $bgOutputFilename)
             use ($params) {
                 $cmd = new \OMV\System\Process('/usr/sbin/omv-backup',
-                    '--show-output');
+                    '--show-output', '--progress');
                 $cmd->setRedirect2to1(true);
                 $cmdLine = $cmd->getCommandLine();
-                if (0 !== $this->exec($cmdLine, $output, $bgOutputFilename))
+                if (0 !== $this->exec($cmdLine, $output, $bgOutputFilename)) {
+                    // Let the web interface fetch the last output lines first.
+                    sleep(5);
                     throw new \OMV\ExecException($cmdLine, $output);
+                }
                 return $output;
             }
         );
