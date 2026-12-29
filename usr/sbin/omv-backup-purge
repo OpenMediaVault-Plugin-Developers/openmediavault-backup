@@ -8,7 +8,7 @@
 # License version 3. This program is licensed "as is" without any
 # warranty of any kind, whether express or implied.
 #
-# version: 1.0.0
+# version: 1.1.0
 #
 # Manually purge old backups, keeping only the most recent N backup sets.
 #
@@ -212,11 +212,23 @@ case ${method} in
   dd|ddfull|fsarchiver)
     # A backup "set" is all the files that share the same date stamp.  List the
     # distinct dates newest first, skip the newest ${keep}, and delete the rest.
+    # Sets without an archive (failed backups) are not counted, but are deleted
+    # once older than the oldest kept backup.
     dates=$(find "${backupDir}" -maxdepth ${OMV_BACKUP_MAX_DEPTH} -type f -name "${prefix}-*" | \
             sed -n 's/.*'"${prefix}"'-\([0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}_[0-9]\{2\}-[0-9]\{2\}-[0-9]\{2\}\).*/\1/p' | \
             sort -r | uniq)
-    total=$(echo "${dates}" | grep -c .)
+    declare -A complete=()
+    while IFS= read -r d; do
+      [ -n "${d}" ] && complete["${d}"]=1
+    done < <(find "${backupDir}" -maxdepth ${OMV_BACKUP_MAX_DEPTH} -type f \
+               \( -name "${prefix}-*.dd.*" -o -name "${prefix}-*.ddfull.*" -o -name "${prefix}-*.fsa" \) | \
+             sed -n 's/.*'"${prefix}"'-\([0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}_[0-9]\{2\}-[0-9]\{2\}-[0-9]\{2\}\)\.\(dd\|ddfull\|fsa\).*/\1/p')
+    total=${#complete[@]}
+    failed=$(($(echo "${dates}" | grep -c .) - total))
     _log "Found ${total} backup set(s)."
+    if [[ ${failed} -gt 0 ]]; then
+      _log "Ignoring ${failed} set(s) without an archive (failed backups)."
+    fi
     if [[ ${total} -le ${keep} ]]; then
       _log "Nothing to purge - ${total} set(s) present, keeping ${keep}."
       exit 0
@@ -224,8 +236,8 @@ case ${method} in
     deleted=0
     index=0
     for d in ${dates}; do
-      index=$((index + 1))
-      if [[ ${index} -le ${keep} ]]; then
+      if [[ ${index} -lt ${keep} ]]; then
+        [ -n "${complete[${d}]}" ] && index=$((index + 1))
         continue
       fi
       _log "Deleting backup set ${d} ..."
