@@ -138,9 +138,7 @@ if [ -n "${delete_date}" ]; then
       borg delete "${backupDir}/borgbackup::${prefix}-${delete_date}"
       if [ $? -eq 0 ]; then
         _log "Deleted borg archive ${prefix}-${delete_date}."
-        if borg compact --help >/dev/null 2>&1; then
-          borg compact "${backupDir}/borgbackup"
-        fi
+        borg compact "${backupDir}/borgbackup"
       else
         _log_error "Failed to delete borg archive ${prefix}-${delete_date}!"
         exit 8
@@ -184,15 +182,13 @@ case ${method} in
       exit 5
     fi
     _log "borgbackup prune complete."
-    # borg >= 1.2 needs an explicit compact to actually free repository space.
-    if borg compact --help >/dev/null 2>&1; then
-      _log "Compacting borg repository to reclaim space ..."
-      borg compact "${backupDir}/borgbackup"
-      if [ $? -eq 0 ]; then
-        _log "borgbackup compact complete."
-      else
-        _log_warning "borgbackup compact failed!"
-      fi
+    # Pruning alone does not free any repository space.
+    _log "Compacting borg repository to reclaim space ..."
+    borg compact "${backupDir}/borgbackup"
+    if [ $? -eq 0 ]; then
+      _log "borgbackup compact complete."
+    else
+      _log_warning "borgbackup compact failed!"
     fi
     # Remove sidecar metadata (and orphaned sidecars) older than the oldest
     # archive we kept.  borg prune only manages archives, not these files.
