@@ -209,12 +209,12 @@ msgid ""
 msgstr "Vengono elencati solo i dischi rimovibili/USB. TUTTI I DATI sul dispositivo selezionato verranno eliminati."
 
 msgid "Only send email on error"
-msgstr ""
+msgstr "Invia email solo in caso di errore"
 
 msgid ""
 "Only send the scheduled backup email if there was an error or warning. "
 "Requires 'Send command output via email' to be enabled in the schedule."
-msgstr ""
+msgstr "Invia l'email del backup pianificato solo se si è verificato un errore o un avviso. Richiede che l'opzione 'Invia l'output del comando tramite e-mail' sia abilitata nella pianificazione."
 
 msgid "Password"
 msgstr "Password"

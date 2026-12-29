@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:49+0000\n"
+"POT-Creation-Date: 2026-12-27 14:33+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
 "Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2025-2026\n"
 "Language-Team: Dutch (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/nl/)\n"
@@ -26,16 +26,16 @@ msgstr "Actie"
 msgid ""
 "An email message with the command output (if any produced) is send to the "
 "user who performs the job."
-msgstr ""
+msgstr "Een e-mailbericht met de opdrachtuitvoer (indien geproduceerd) wordt verzonden naar de gebruiker die de taak uitvoert."
 
 msgid "April"
-msgstr ""
+msgstr "April"
 
 msgid "At reboot"
-msgstr ""
+msgstr "Bij opnieuw opstarten"
 
 msgid "August"
-msgstr ""
+msgstr "Augustus"
 
 msgid "Backup"
 msgstr "Back-up"
@@ -53,13 +53,13 @@ msgid "Cancel"
 msgstr "Annuleren"
 
 msgid "Certain date"
-msgstr ""
+msgstr "Bepaalde datum"
 
 msgid "Comment"
-msgstr ""
+msgstr "Commentaar"
 
 msgid "Daily"
-msgstr ""
+msgstr "Dagelijks"
 
 msgid "Date"
 msgstr "Datum"
@@ -68,13 +68,13 @@ msgid "Date & Time"
 msgstr "Datum & Tijd"
 
 msgid "Day of month"
-msgstr ""
+msgstr "Dag van maand"
 
 msgid "Day of week"
-msgstr ""
+msgstr "Dag van week"
 
 msgid "December"
-msgstr ""
+msgstr "December"
 
 msgid ""
 "Delete old backups now, keeping only the most recent ones. Old backups are "
@@ -92,22 +92,22 @@ msgid "Edit scheduled backup."
 msgstr "Geplande back-up bewerken."
 
 msgid "Enabled"
-msgstr ""
+msgstr "Ingeschakeld"
 
 msgid "Every N day of month"
-msgstr ""
+msgstr "Elke N dagen van de maand"
 
 msgid "Every N hour"
-msgstr ""
+msgstr "Elke N uur"
 
 msgid "Every N minute"
-msgstr ""
+msgstr "Elke N minuten"
 
 msgid "Extra options"
 msgstr "Extra opties"
 
 msgid "February"
-msgstr ""
+msgstr "Februari"
 
 msgid "Filesystem"
 msgstr "Bestandssysteem"
@@ -123,13 +123,13 @@ msgid ""
 msgstr "Alleen voor gevorderde gebruikers - Niet gebruiken tenzij het exacte root-apparaat bekend is."
 
 msgid "Friday"
-msgstr ""
+msgstr "Vrijdag"
 
 msgid "Hour"
-msgstr ""
+msgstr "Uur"
 
 msgid "Hourly"
-msgstr ""
+msgstr "Uurlijks"
 
 msgid ""
 "How the Keep value is interpreted when old backups are purged. 'By age' "
@@ -140,7 +140,7 @@ msgstr "De wijze waarop de waarde Behouden wordt geïnterpreteerd wanneer oude b
 msgid ""
 "If a password is specified, backup will be encrypted. Must be between 6 and "
 "64 characters."
-msgstr ""
+msgstr "Als er een wachtwoord is opgegeven, wordt de back-up gecodeerd. Moet tussen de 6 en 64 tekens zijn."
 
 msgid ""
 "In 'by age' mode this keeps X days of backups (uses find -mtime). In 'by "
@@ -152,13 +152,13 @@ msgid "Info"
 msgstr "Info"
 
 msgid "January"
-msgstr ""
+msgstr "Januari"
 
 msgid "July"
-msgstr ""
+msgstr "Juli"
 
 msgid "June"
-msgstr ""
+msgstr "Juni"
 
 msgid "Keep"
 msgstr "Bewaren"
@@ -170,10 +170,10 @@ msgid "Keep by count (number of backups)"
 msgstr "Bewaren op aantal (aantal back-ups)"
 
 msgid "March"
-msgstr ""
+msgstr "Maart"
 
 msgid "May"
-msgstr ""
+msgstr "Mei"
 
 msgid "Message"
 msgstr "Bericht"
@@ -182,19 +182,19 @@ msgid "Method"
 msgstr "Methode"
 
 msgid "Minute"
-msgstr ""
+msgstr "Minuut"
 
 msgid "Monday"
-msgstr ""
+msgstr "Maandag"
 
 msgid "Month"
-msgstr ""
+msgstr "Maand"
 
 msgid "Monthly"
-msgstr ""
+msgstr "Maandelijks"
 
 msgid "November"
-msgstr ""
+msgstr "November"
 
 msgid ""
 "Number of most recent backup sets (borg archives) to keep. Everything older "
@@ -202,12 +202,20 @@ msgid ""
 msgstr "Aantal meest recente back-upsets (borgarchieven) om te bewaren. Alles wat ouder is, wordt verwijderd."
 
 msgid "October"
-msgstr ""
+msgstr "Oktober"
 
 msgid ""
 "Only removable/USB disks are listed. ALL DATA on the selected device will be"
 " erased."
 msgstr "Alleen verwijderbare/USB-schijven worden vermeld. ALLE GEGEVENS op het geselecteerde apparaat worden gewist."
+
+msgid "Only send email on error"
+msgstr "Alleen e-mail verzenden bij een fout"
+
+msgid ""
+"Only send the scheduled backup email if there was an error or warning. "
+"Requires 'Send command output via email' to be enabled in the schedule."
+msgstr "Stuur de geplande back-up e-mail alleen als er een fout of waarschuwing was. Vereist dat 'Uitvoeringsresultaat per e-mail verzenden' is ingeschakeld in de planning."
 
 msgid "Password"
 msgstr "Wachtwoord"
@@ -243,7 +251,7 @@ msgid "Run a backup now."
 msgstr "Nu een back-up uitvoeren."
 
 msgid "Saturday"
-msgstr ""
+msgstr "Zaterdag"
 
 msgid "Schedule"
 msgstr "Planning"
@@ -258,10 +266,10 @@ msgid "Select a removable device ..."
 msgstr "Selecteer een verwijderbaar apparaat…"
 
 msgid "Send command output via email"
-msgstr ""
+msgstr "Opdrachtuitvoer versturen via e-mail"
 
 msgid "September"
-msgstr ""
+msgstr "September"
 
 msgid "Settings"
 msgstr "Instellingen"
@@ -282,7 +290,7 @@ msgid "Starting backup ..."
 msgstr "Back-up starten…"
 
 msgid "Sunday"
-msgstr ""
+msgstr "Zondag"
 
 msgid "Target device"
 msgstr "Doelapparaat"
@@ -304,10 +312,10 @@ msgid ""
 msgstr "Hierdoor worden alle, behalve de {{ keep }} meest recente back-ups, permanent verwijderd. Doorgaan?"
 
 msgid "Thursday"
-msgstr ""
+msgstr "Donderdag"
 
 msgid "Time of execution"
-msgstr ""
+msgstr "Tijdstip van uitvoering"
 
 msgid ""
 "To exclude addition directories, add --exclude= before each directory and "
@@ -316,7 +324,7 @@ msgid ""
 msgstr "Voeg om extra mappen uit te sluiten, vóór elke map --exclude= toe en scheidt extra vermeldingen met een spatie.<br/>Waarschuwing!! Met incorrecte opties kan de back-up corrupt raken."
 
 msgid "Tuesday"
-msgstr ""
+msgstr "Dinsdag"
 
 msgid "Updated backup settings."
 msgstr "Back-upinstellingen bijgewerkt."
@@ -328,10 +336,10 @@ msgid "Volume label"
 msgstr "Volume-label"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "Woensdag"
 
 msgid "Weekly"
-msgstr ""
+msgstr "Wekelijks"
 
 msgid ""
 "Write a recovery bundle (the selected backup, the restore helper, its "
@@ -345,7 +353,7 @@ msgid "Write the selected backup to a removable recovery USB device."
 msgstr "Schrijf de geselecteerde back-up naar een verwijderbaar herstel-USB-apparaat."
 
 msgid "Yearly"
-msgstr ""
+msgstr "Jaarlijks"
 
 msgid "borgbackup"
 msgstr "borgbackup"

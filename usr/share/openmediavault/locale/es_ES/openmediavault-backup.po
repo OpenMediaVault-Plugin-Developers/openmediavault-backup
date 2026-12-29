@@ -4,7 +4,7 @@
 # 
 # Translators:
 # Heather Freelig, 2026
-# Raul Fernandez Garcia <raulfg3@gmail.com>, 2014,2016,2018,2022-2023
+# Raul Fernandez Garcia <raulfg3@gmail.com>, 2014-2018,2020-2023
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-backup\n"
@@ -12,11 +12,11 @@ msgstr ""
 "POT-Creation-Date: 2026-12-27 14:33+0000\n"
 "PO-Revision-Date: 2014-07-19 17:36+0000\n"
 "Last-Translator: Heather Freelig, 2026\n"
-"Language-Team: Spanish (Spain) (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/es_ES/)\n"
+"Language-Team: Spanish (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-backup/language/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es_ES\n"
+"Language: es\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 msgid "Action"
@@ -209,12 +209,12 @@ msgid ""
 msgstr "Solo se enumeran los discos extraíbles/USB. SE BORRARÁN TODOS LOS DATOS del dispositivo seleccionado."
 
 msgid "Only send email on error"
-msgstr ""
+msgstr "Enviar correo electrónico solo en caso de error"
 
 msgid ""
 "Only send the scheduled backup email if there was an error or warning. "
 "Requires 'Send command output via email' to be enabled in the schedule."
-msgstr ""
+msgstr "Enviar el correo electrónico de la copia de seguridad programada solo si se produjo un error o una advertencia. Requiere que esté habilitada la opción «Enviar salida del comando por correo electrónico» en la programación."
 
 msgid "Password"
 msgstr "Contraseña"

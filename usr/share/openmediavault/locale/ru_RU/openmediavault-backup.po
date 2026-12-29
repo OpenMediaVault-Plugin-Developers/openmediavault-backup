@@ -210,12 +210,12 @@ msgid ""
 msgstr "Показаны только съёмные/USB-диски. ВСЕ ДАННЫЕ на выбранном устройстве будут стёрты."
 
 msgid "Only send email on error"
-msgstr ""
+msgstr "Отправлять электронное сообщение только при ошибке"
 
 msgid ""
 "Only send the scheduled backup email if there was an error or warning. "
 "Requires 'Send command output via email' to be enabled in the schedule."
-msgstr ""
+msgstr "Отправлять электронное сообщение о запланированном резервном копировании только при ошибке или предупреждении. Требуется, чтобы в расписании была включена опция «Отправлять вывод команды по электронной почте»."
 
 msgid "Password"
 msgstr "Пароль"

@@ -210,12 +210,12 @@ msgid ""
 msgstr "Alleen verwijderbare/USB-schijven worden vermeld. ALLE GEGEVENS op het geselecteerde apparaat worden gewist."
 
 msgid "Only send email on error"
-msgstr ""
+msgstr "Alleen e-mail verzenden bij een fout"
 
 msgid ""
 "Only send the scheduled backup email if there was an error or warning. "
 "Requires 'Send command output via email' to be enabled in the schedule."
-msgstr ""
+msgstr "Stuur de geplande back-up e-mail alleen als er een fout of waarschuwing was. Vereist dat 'Uitvoeringsresultaat per e-mail verzenden' is ingeschakeld in de planning."
 
 msgid "Password"
 msgstr "Wachtwoord"
