@@ -560,6 +560,13 @@ case ${method} in
           exit 19
         else
           _log "borgbackup prune complete."
+          # Pruning alone does not free any repository space.
+          borg compact "${backupDir}/borgbackup" 2>&1 | tee -a "${logFile}" >&2
+          if [ ${PIPESTATUS[0]} -eq 0 ]; then
+            _log "borgbackup compact complete."
+          else
+            _log_warning "borgbackup compact failed!"
+          fi
         fi
       fi
     fi
