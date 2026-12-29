@@ -1,3 +1,15 @@
+openmediavault-backup (8.1.4) stable; urgency=low
+
+  * Show progress and estimated remaining time for manual dd and ddfull
+    backups and the elapsed time for the other methods
+  * Add --progress option to omv-backup
+  * Delete incomplete zstd files if a backup fails
+  * Do not count failed backups as backup sets when purging by count
+  * Do not run fstrim on swap when using the ddfull method
+  * Show the reason of a failed manual backup in the output window
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Tue, 29 Dec 2026 13:23:43 +0000
+
 openmediavault-backup (8.1.3) stable; urgency=low
 
   * Create temporary file for the scheduled backup output in /var/tmp
