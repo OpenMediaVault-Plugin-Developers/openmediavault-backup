@@ -11,7 +11,7 @@
 # Copyright (c) 2026 openmediavault plugin developers
 # Licensed under the GNU General Public License version 3.
 #
-# version: 1.0.0
+# version: 1.0.1
 #
 
 . /etc/default/openmediavault
@@ -162,7 +162,7 @@ list_backups_json()
   fi
   local prefix="${OMV_BACKUP_FILE_PREFIX}"
   local repo="${backupDir}/borgbackup"
-  local d m name passwd bytes size desc first=1
+  local d m name names passwd bytes size desc first=1 listed=1
   local -A methods
 
   # The real borg backups are the archives inside the repository - the source
@@ -171,12 +171,13 @@ list_backups_json()
   if [ -d "${repo}" ]; then
     passwd="$(omv_config_get "/config/system/backup/passwd" 2>/dev/null)"
     [ -n "${passwd}" ] && export BORG_PASSPHRASE="${passwd}"
+    names=$(borg list --short "${repo}" 2>/dev/null) || listed=0
     while read -r name; do
       [ -z "${name}" ] && continue
       d="${name#"${prefix}"-}"
       [ "${d}" = "${name}" ] && continue
       methods["${d}"]="borg"
-    done < <(borg list --short "${repo}" 2>/dev/null)
+    done <<< "${names}"
   fi
 
   # Add dates that exist as top-level dated files.  Determine the method from
@@ -198,6 +199,10 @@ list_backups_json()
       else
         m="metadata"
       fi
+    elif [ "${m}" = "borg" ] && [ ${listed} -eq 1 ]; then
+      # The archive was pruned. If borg can't read the repository (e.g. wrong
+      # password), keep it listed so that backups don't seem to vanish.
+      m="metadata"
     fi
     methods["${d}"]="${m}"
   done
